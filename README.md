@@ -1,0 +1,1 @@
+A Gesture-Based Virtual Mouse system that uses computer vision and hand tracking to control cursor movement, left click, right click, and scrolling without a physical mouse.
